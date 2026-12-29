@@ -1,5 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
-  <!-- Favo: um hexágono cheio. A cor é explícita porque `currentColor` não vale em favicon. -->
-  <path d="M50 6 88 28v44L50 94 12 72V28Z" fill="#EB5E28" />
-  <path d="M50 30 67 40v20L50 70 33 60V40Z" fill="#0E1014" />
+  <!-- Colmeia: três favos encaixados, dois cor de mel e um na cor de destaque do sistema.
+       As cores são explícitas porque `currentColor` não vale em favicon. -->
+  <path d="M29.2 10.8 47.6 21.4 47.6 42.6 29.2 53.2 10.9 42.6 10.9 21.4Z" fill="#F5A524" />
+  <path d="M70.8 10.8 89.1 21.4 89.1 42.6 70.8 53.2 52.4 42.6 52.4 21.4Z" fill="#F5A524" />
+  <path d="M50.0 46.8 68.4 57.4 68.4 78.6 50.0 89.2 31.6 78.6 31.6 57.4Z" fill="#EB5E28" />
 </svg>
